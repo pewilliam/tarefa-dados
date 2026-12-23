@@ -1,4 +1,4 @@
-# Desafio da tarde – Engenharia de Dados
+# Desafio – Engenharia de Dados
 
 > **Dados 100% fictícios.** Nenhum parceiro ou pedido aqui existe de verdade.
 
