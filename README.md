@@ -8,9 +8,6 @@ Você recebeu os pedidos de novembro/2026 de uma plataforma de delivery e o cada
 parceiros (lojas e restaurantes). Os arquivos vieram **com problemas**, como na vida real.
 Seu trabalho é limpar os dados e responder algumas perguntas do negócio.
 
-Use as ferramentas que quiser. No fim, você vai **me explicar como fez** cada parte, então não
-deixe no código nada que você não saiba explicar.
-
 ## Arquivos
 
 | Arquivo | O que tem |
