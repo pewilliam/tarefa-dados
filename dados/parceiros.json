@@ -1,0 +1,442 @@
+[
+  {
+    "id": "P001",
+    "nome_fantasia": "Sabor da Praça",
+    "categoria": "Restaurante",
+    "endereco": {
+      "bairro": "Setor Oeste",
+      "cidade": "Goiânia",
+      "uf": "GO"
+    },
+    "ativo": true
+  },
+  {
+    "id": "P014",
+    "nome_fantasia": "Empório do Lago",
+    "categoria": "Restaurante",
+    "endereco": {
+      "bairro": "Setor Oeste",
+      "cidade": "Anápolis",
+      "uf": "GO"
+    },
+    "ativo": true
+  },
+  {
+    "id": "P018",
+    "nome_fantasia": "Point do Lago",
+    "categoria": "Lanchonete",
+    "endereco": {
+      "bairro": "Bela Vista",
+      "cidade": "Goiânia",
+      "uf": "GO"
+    },
+    "ativo": true
+  },
+  {
+    "id": "P030",
+    "nome_fantasia": "Cantina da Vila",
+    "categoria": "Lanchonete",
+    "endereco": {
+      "bairro": "Vila Nova",
+      "cidade": "Anápolis",
+      "uf": "GO"
+    },
+    "ativo": true
+  },
+  {
+    "id": "P016",
+    "nome_fantasia": "Cia da Praça",
+    "categoria": "Lanchonete",
+    "endereco": {
+      "bairro": "Centro",
+      "cidade": "Goiânia",
+      "uf": "GO"
+    },
+    "ativo": true
+  },
+  {
+    "id": "P015",
+    "nome_fantasia": "Empório Nativo",
+    "categoria": "Lanchonete",
+    "endereco": {
+      "bairro": "Centro",
+      "cidade": "Catalão",
+      "uf": "GO"
+    },
+    "ativo": true
+  },
+  {
+    "id": "P012",
+    "nome_fantasia": "Point Real",
+    "categoria": "Farmacia",
+    "endereco": {
+      "bairro": "Setor Oeste",
+      "cidade": "Anápolis",
+      "uf": "GO"
+    },
+    "ativo": true
+  },
+  {
+    "id": "P025",
+    "nome_fantasia": "Point Nativo",
+    "categoria": "Mercado",
+    "endereco": {
+      "bairro": "Vila Nova",
+      "cidade": "Uberlândia",
+      "uf": "MG"
+    },
+    "ativo": false
+  },
+  {
+    "id": "P005",
+    "nome_fantasia": "Empório Real",
+    "categoria": "MERCADO ",
+    "endereco": {
+      "bairro": "Setor Sul",
+      "cidade": "Anápolis",
+      "uf": "GO"
+    },
+    "ativo": true
+  },
+  {
+    "id": "P027",
+    "nome_fantasia": "Casa do Lago",
+    "categoria": "Restaurante",
+    "endereco": {
+      "bairro": "Setor Oeste",
+      "cidade": "Goiânia",
+      "uf": "GO"
+    },
+    "ativo": true
+  },
+  {
+    "id": "P009",
+    "nome_fantasia": "Sabor do Cerrado",
+    "categoria": "restaurante",
+    "endereco": {
+      "bairro": "Setor Oeste",
+      "cidade": "Goiânia",
+      "uf": "GO"
+    },
+    "ativo": true
+  },
+  {
+    "id": "P039",
+    "nome_fantasia": "Cia da Vila",
+    "categoria": "Lanchonete",
+    "endereco": {
+      "bairro": "Bela Vista",
+      "cidade": "Uberlândia",
+      "uf": "MG"
+    },
+    "ativo": true
+  },
+  {
+    "id": "P010",
+    "nome_fantasia": "Recanto da Praça",
+    "categoria": "Restaurante ",
+    "endereco": {
+      "bairro": "Vila Nova",
+      "cidade": "Uberlândia",
+      "uf": "MG"
+    },
+    "ativo": true
+  },
+  {
+    "id": "P035",
+    "nome_fantasia": "Empório do Cerrado",
+    "categoria": "Mercado",
+    "endereco": {
+      "bairro": "Setor Oeste",
+      "cidade": "Goiânia",
+      "uf": "GO"
+    },
+    "ativo": true
+  },
+  {
+    "id": "P007",
+    "nome_fantasia": "Sabor Central",
+    "categoria": " Lanchonete",
+    "endereco": {
+      "bairro": "Vila Nova",
+      "cidade": "Rio Verde",
+      "uf": "GO"
+    },
+    "ativo": true
+  },
+  {
+    "id": "P024",
+    "nome_fantasia": "Empório Ipê",
+    "categoria": "Restaurante",
+    "endereco": {
+      "bairro": "Setor Sul",
+      "cidade": "Rio Verde",
+      "uf": "GO"
+    },
+    "ativo": false
+  },
+  {
+    "id": "P002",
+    "nome_fantasia": "Cantina Central",
+    "categoria": "RESTAURANTE",
+    "endereco": {
+      "bairro": "Centro",
+      "cidade": "Anápolis",
+      "uf": "GO"
+    },
+    "ativo": true
+  },
+  {
+    "id": "P023",
+    "nome_fantasia": "Casa da Praça",
+    "categoria": "FARMACIA",
+    "endereco": {
+      "bairro": "Vila Nova",
+      "cidade": "Rio Verde",
+      "uf": "GO"
+    },
+    "ativo": false
+  },
+  {
+    "id": "P019",
+    "nome_fantasia": "Sabor Bom Gosto",
+    "categoria": "lanchonete",
+    "endereco": {
+      "bairro": "Setor Oeste",
+      "cidade": "Uberlândia",
+      "uf": "MG"
+    },
+    "ativo": false
+  },
+  {
+    "id": "P032",
+    "nome_fantasia": "Sabor da Vila",
+    "categoria": "LANCHONETE",
+    "endereco": {
+      "bairro": "Jardim América",
+      "cidade": "Uberlândia",
+      "uf": "MG"
+    },
+    "ativo": true
+  },
+  {
+    "id": "P013",
+    "nome_fantasia": "Point do Cerrado",
+    "categoria": "mercado",
+    "endereco": {
+      "bairro": "Bela Vista",
+      "cidade": "Palmas",
+      "uf": "TO"
+    },
+    "ativo": true
+  },
+  {
+    "id": "P008",
+    "nome_fantasia": "Cia Nativo",
+    "categoria": "farmácia",
+    "endereco": {
+      "bairro": "Centro",
+      "cidade": "Uberlândia",
+      "uf": "MG"
+    },
+    "ativo": true
+  },
+  {
+    "id": "P022",
+    "nome_fantasia": "Ponto da Praça",
+    "categoria": "Restaurante ",
+    "endereco": {
+      "bairro": "Vila Nova",
+      "cidade": "Rio Verde",
+      "uf": "GO"
+    },
+    "ativo": true
+  },
+  {
+    "id": "P026",
+    "nome_fantasia": "Point Primavera",
+    "categoria": "Lanchonete",
+    "endereco": {
+      "bairro": "Centro",
+      "cidade": "Anápolis",
+      "uf": "GO"
+    },
+    "ativo": true
+  },
+  {
+    "id": "P020",
+    "nome_fantasia": "Ponto Primavera",
+    "categoria": "Farmácia",
+    "endereco": {
+      "bairro": "Vila Nova",
+      "cidade": "Palmas",
+      "uf": "TO"
+    },
+    "ativo": true
+  },
+  {
+    "id": "P029",
+    "nome_fantasia": "Recanto do Cerrado",
+    "categoria": "restaurante",
+    "endereco": {
+      "bairro": "Bela Vista",
+      "cidade": "Uberlândia",
+      "uf": "MG"
+    },
+    "ativo": false
+  },
+  {
+    "id": "P006",
+    "nome_fantasia": "Sabor do Lago",
+    "categoria": "Restaurante",
+    "endereco": {
+      "bairro": "Bela Vista",
+      "cidade": "Goiânia",
+      "uf": "GO"
+    },
+    "ativo": true
+  },
+  {
+    "id": "P028",
+    "nome_fantasia": "Point da Praça",
+    "categoria": "restaurante",
+    "endereco": {
+      "bairro": "Jardim América",
+      "cidade": "Uberlândia",
+      "uf": "MG"
+    },
+    "ativo": true
+  },
+  {
+    "id": "P003",
+    "nome_fantasia": "Casa Primavera",
+    "categoria": "Mercado",
+    "endereco": {
+      "bairro": "Setor Oeste",
+      "cidade": "Uberlândia",
+      "uf": "MG"
+    },
+    "ativo": true
+  },
+  {
+    "id": "P017",
+    "nome_fantasia": "Cia Real",
+    "categoria": "Restaurante",
+    "endereco": {
+      "bairro": "Bela Vista",
+      "cidade": "Goiânia",
+      "uf": "GO"
+    },
+    "ativo": true
+  },
+  {
+    "id": "P036",
+    "nome_fantasia": "Recanto Bom Gosto",
+    "categoria": "Farmácia",
+    "endereco": {
+      "bairro": "Setor Sul",
+      "cidade": "Catalão",
+      "uf": "GO"
+    },
+    "ativo": true
+  },
+  {
+    "id": "P037",
+    "nome_fantasia": "Cantina Nativo",
+    "categoria": "Lanchonete",
+    "endereco": {
+      "bairro": "Setor Sul",
+      "cidade": "Palmas",
+      "uf": "TO"
+    },
+    "ativo": true
+  },
+  {
+    "id": "P011",
+    "nome_fantasia": "Cantina da Praça",
+    "categoria": "Restaurante",
+    "endereco": {
+      "bairro": "Bela Vista",
+      "cidade": "Uberlândia",
+      "uf": "MG"
+    },
+    "ativo": true
+  },
+  {
+    "id": "P034",
+    "nome_fantasia": "Cia Ipê",
+    "categoria": "Restaurante",
+    "endereco": {
+      "bairro": "Vila Nova",
+      "cidade": "Goiânia",
+      "uf": "GO"
+    },
+    "ativo": true
+  },
+  {
+    "id": "P033",
+    "nome_fantasia": "Recanto Real",
+    "categoria": "Restaurante",
+    "endereco": {
+      "bairro": "Setor Sul",
+      "cidade": "Goiânia",
+      "uf": "GO"
+    },
+    "ativo": true
+  },
+  {
+    "id": "P031",
+    "nome_fantasia": "Ponto Real",
+    "categoria": "RESTAURANTE",
+    "endereco": {
+      "bairro": "Bela Vista",
+      "cidade": "Anápolis",
+      "uf": "GO"
+    },
+    "ativo": true
+  },
+  {
+    "id": "P038",
+    "nome_fantasia": "Point Central",
+    "categoria": "Farmácia",
+    "endereco": {
+      "bairro": "Vila Nova",
+      "cidade": "Goiânia",
+      "uf": "GO"
+    },
+    "ativo": true
+  },
+  {
+    "id": "P040",
+    "nome_fantasia": "Cantina Ipê",
+    "categoria": "Restaurante",
+    "endereco": {
+      "bairro": "Setor Oeste",
+      "cidade": "Goiânia",
+      "uf": "GO"
+    },
+    "ativo": true
+  },
+  {
+    "id": "P021",
+    "nome_fantasia": "Ponto do Cerrado",
+    "categoria": "Farmácia",
+    "endereco": {
+      "bairro": "Jardim América",
+      "cidade": "Palmas",
+      "uf": "TO"
+    },
+    "ativo": true
+  },
+  {
+    "id": "P004",
+    "nome_fantasia": "Casa do Cerrado",
+    "categoria": "Restaurante",
+    "endereco": {
+      "bairro": "Centro",
+      "cidade": "Uberlândia",
+      "uf": "MG"
+    },
+    "ativo": true
+  }
+]

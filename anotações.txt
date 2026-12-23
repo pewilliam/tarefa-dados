@@ -1,0 +1,20 @@
+id_pedido sempre com 8 caractéres, sempre com prefixo "PD".
+id_parceiro sempre com 4 caractéres, sempre com prefixo "P".
+
+data_pedido varia sua formatação de data, 
+    podendo alternar entre formatos como: 
+        dd/MM/yyyy hh:mm:ss
+        yyyy-MM-dd hh:mm:ss
+        dd/MM/yyyy hh:mm
+
+campo de valor também varia formatação,
+    podendo alternar entre formatos como:
+        ##.##
+        R$ ##,##
+        ##,##
+
+campo de status também varia formatação,
+    podendo alternar entre formatos como:
+        "entregue"
+        "ENTREGUE"
+        "cancelado"
